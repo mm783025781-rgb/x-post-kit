@@ -1,7 +1,7 @@
 # x-post-kit
 
 [![CI](https://github.com/mm783025781-rgb/x-post-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/mm783025781-rgb/x-post-kit/actions/workflows/ci.yml)
-![python](https://img.shields.io/badge/python-3.9%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green)
+![python](https://img.shields.io/badge/python-3.10%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green)
 
 Small, dependency-free tools for writing posts that fit X's **weighted** 280 limit, built for bilingual (中文 / English) market posts.
 
