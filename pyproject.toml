@@ -7,7 +7,7 @@ name = "x-post-kit"
 version = "0.1.0"
 description = "CJK-aware X post toolkit: weighted 280 counter, post linter, Telegram image sender"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "maomao wang"}]
 dependencies = []
